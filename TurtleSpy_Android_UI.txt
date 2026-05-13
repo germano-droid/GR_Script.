@@ -1,0 +1,67 @@
+-- ANDROID UI PATCH PARA TURTLE SPY
+-- Cole isso no seu Turtle Spy.lua
+
+local colorSettings = {
+    Main = {
+        HeaderColor = Color3.fromRGB(32, 34, 37),
+        HeaderShadingColor = Color3.fromRGB(24, 26, 27),
+        HeaderTextColor = Color3.fromRGB(255,255,255),
+
+        MainBackgroundColor = Color3.fromRGB(18,18,18),
+        InfoScrollingFrameBgColor = Color3.fromRGB(20,20,20),
+
+        ScrollBarImageColor = Color3.fromRGB(0, 170, 255)
+    },
+
+    RemoteButtons = {
+        BorderColor = Color3.fromRGB(45,45,45),
+        BackgroundColor = Color3.fromRGB(28,28,30),
+
+        TextColor = Color3.fromRGB(255,255,255),
+        NumberTextColor = Color3.fromRGB(0,170,255)
+    },
+
+    MainButtons = {
+        BorderColor = Color3.fromRGB(45,45,45),
+        BackgroundColor = Color3.fromRGB(35,35,35),
+
+        TextColor = Color3.fromRGB(255,255,255)
+    },
+
+    Code = {
+        BackgroundColor = Color3.fromRGB(15,15,15),
+        TextColor = Color3.fromRGB(0,255,170),
+
+        CreditsColor = Color3.fromRGB(120,120,120)
+    }
+}
+
+local function Androidify(obj)
+    local corner = Instance.new("UICorner")
+    corner.CornerRadius = UDim.new(0,12)
+    corner.Parent = obj
+
+    local stroke = Instance.new("UIStroke")
+    stroke.Thickness = 1
+    stroke.Color = Color3.fromRGB(60,60,60)
+    stroke.Transparency = 0.3
+    stroke.Parent = obj
+end
+
+Androidify(mainFrame)
+Androidify(Header)
+Androidify(RemoteButton)
+Androidify(RemoteButton2)
+Androidify(CodeFrame)
+Androidify(InfoFrame)
+Androidify(BrowserHeader)
+
+-- TROQUE:
+-- Enum.Font.SourceSans
+-- POR:
+-- Enum.Font.Gotham
+
+-- TROQUE:
+-- Enum.Font.SourceSansLight
+-- POR:
+-- Enum.Font.GothamMedium
